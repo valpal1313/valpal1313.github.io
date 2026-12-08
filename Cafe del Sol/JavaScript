@@ -1,0 +1,144 @@
+// Get saved shopping cart
+function getCart() {
+    return JSON.parse(sessionStorage.getItem("cafeCart") || "[]");
+}
+
+// Save shopping cart
+function saveCart(cart) {
+    sessionStorage.setItem("cafeCart", JSON.stringify(cart));
+}
+
+// Add an item to the cart
+function addToCart(name, price, quantity = 1, size = "") {
+    const cart = getCart();
+
+    const existingItem = cart.find(item =>
+        item.name === name && item.size === size
+    );
+
+    if (existingItem) {
+        existingItem.quantity += quantity;
+    } else {
+        cart.push({
+            name: name,
+            price: Number(price),
+            quantity: quantity,
+            size: size
+        });
+    }
+
+    saveCart(cart);
+}
+
+// Format prices
+function money(amount) {
+    return "$" + Number(amount).toFixed(2);
+}
+
+// Display shopping cart
+function updateCartDisplay() {
+    const cartItems = document.getElementById("cartItems");
+
+    // Only run this section on the Order page
+    if (!cartItems) return;
+
+    const totalElement = document.getElementById("cartTotal");
+    const emptyMessage = document.getElementById("emptyCartMessage");
+    const cart = getCart();
+
+    cartItems.innerHTML = "";
+    let total = 0;
+
+    if (cart.length === 0) {
+        if (emptyMessage) emptyMessage.style.display = "block";
+        if (totalElement) totalElement.textContent = money(0);
+        return;
+    }
+
+    if (emptyMessage) emptyMessage.style.display = "none";
+
+    cart.forEach(item => {
+        const itemTotal = item.price * item.quantity;
+        total += itemTotal;
+
+        const row = document.createElement("div");
+        row.className = "cart-row";
+
+        const product = document.createElement("span");
+        product.textContent =
+            item.name +
+            (item.size ? " (Size: " + item.size + ")" : "") +
+            " × " + item.quantity;
+
+        const price = document.createElement("strong");
+        price.textContent = money(itemTotal);
+
+        row.appendChild(product);
+        row.appendChild(price);
+        cartItems.appendChild(row);
+    });
+
+    if (totalElement) {
+        totalElement.textContent = money(total);
+    }
+}
+
+// Set up buttons when the page loads
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Add to Cart buttons
+    document.querySelectorAll(".add-cart").forEach(button => {
+        button.addEventListener("click", function () {
+
+            const sizeSelectId = this.dataset.sizeSelect;
+            let selectedSize = "";
+
+            if (sizeSelectId) {
+                const sizeSelect = document.getElementById(sizeSelectId);
+                selectedSize = sizeSelect.value;
+
+                const feedback =
+                    document.getElementById("shirtSizeFeedback");
+
+                if (!selectedSize) {
+                    if (feedback) {
+                        feedback.textContent =
+                            "Please select a shirt size first.";
+                    }
+
+                    sizeSelect.focus();
+                    return;
+                }
+
+                if (feedback) feedback.textContent = "";
+            }
+
+            addToCart(
+                this.dataset.name,
+                this.dataset.price,
+                1,
+                selectedSize
+            );
+
+            this.textContent = "Added!";
+
+            setTimeout(() => {
+                this.textContent = "Add to Cart";
+            }, 1200);
+        });
+    });
+
+    // Clear Shopping Cart button
+    const clearCartButton =
+        document.getElementById("clearCartButton");
+
+    if (clearCartButton) {
+        clearCartButton.addEventListener("click", function () {
+            sessionStorage.removeItem("cafeCart");
+            updateCartDisplay();
+        });
+    }
+
+    // Show cart contents on the Order page
+    updateCartDisplay();
+});

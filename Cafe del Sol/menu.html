@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Café del Sol | Our Menu</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Caveat:wght@400;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Website CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="website-container">
+
+    <!-- HEADER AND NAVIGATION -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+
+            <a class="navbar-brand logo" href="index.html">
+                <div>
+                    <span class="logo-name">Cafe del Sol</span>
+                    <small>CASA DE CAFE</small>
+                </div>
+                <span class="sun-logo">☼</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav ms-auto align-items-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Our Menu</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="story.html">Our Story</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="merch.html">Merch</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="visit.html">Visit Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link order-button" href="order.html">
+                            cart
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- TAGLINE -->
+    <section class="tagline">
+        <h1>Your happy place, one cup at a time.</h1>
+    </section>
+
+    <!-- MENU INTRODUCTION -->
+    <main class="menu-content">
+
+        <section class="menu-heading">
+            <h1>Our Signature Drinks</h1>
+
+            <p>
+                A little sunshine in every sip.
+            </p>
+
+            <p class="homemade-message">
+                All our syrups and juices are homemade with love!
+            </p>
+        </section>
+
+        <!-- DRINK MENU -->
+        <div class="menu-grid">
+
+            <!-- DRINK 1 -->
+            <article class="drink-card">
+
+                <img src="images/El Sol De mis Ojos.png"
+                     alt="El Sol de Mis Ojos orange drink"
+                     class="drink-image">
+
+                <h2>El Sol de Mis Ojos</h2>
+
+                <p>
+                    A refreshing orange juice-based drink
+                    sweetened with our homemade vanilla syrup.
+                </p>
+
+                <span class="drink-temperature">Iced Only ☀</span>
+
+                <label for="solSize">Choose Your Size:</label>
+
+                <select class="form-select drink-size" id="solSize">
+                    <option value="">Select a size</option>
+                    <option value="Small">Small - $2.99</option>
+                    <option value="Medium">Medium - $3.99</option>
+                    <option value="Large">Large - $4.99</option>
+                </select>
+
+                <button type="button"
+                        class="btn btn-sun add-cart"
+                        data-name="El Sol de Mis Ojos"
+                        data-size-select="solSize"
+                        data-temperature="Iced"
+                        data-price-by-size="true">
+                    Add to Cart
+                </button>
+
+            </article>
+
+            <!-- DRINK 2 -->
+            <article class="drink-card">
+
+                <img src="images/Sunrise Dream.png"
+                     alt="Sunrise Cream white chocolate latte"
+                     class="drink-image">
+
+                <h2>Sunrise Dream</h2>
+
+                <p>
+                    A creamy white chocolate latte with
+                    a touch of our homemade orange syrup.
+                </p>
+
+                <label for="sunriseTemperature">Choose Hot or Iced:</label>
+
+                <select class="form-select drink-temperature-select"
+                        id="sunriseTemperature">
+                    <option value="">Select temperature</option>
+                    <option value="Hot">Hot</option>
+                    <option value="Iced">Iced</option>
+                </select>
+
+                <label for="sunriseSize">Choose Your Size:</label>
+
+                <select class="form-select drink-size" id="sunriseSize">
+                    <option value="">Select a size</option>
+                    <option value="Small">Small - $2.99</option>
+                    <option value="Medium">Medium - $3.99</option>
+                    <option value="Large">Large - $4.99</option>
+                </select>
+
+                <button type="button"
+                        class="btn btn-sun add-cart"
+                        data-name="Sunrise Cream"
+                        data-size-select="sunriseSize"
+                        data-temp-select="sunriseTemperature"
+                        data-price-by-size="true">
+                    Add to Cart
+                </button>
+
+            </article>
+
+            <!-- DRINK 3 -->
+            <article class="drink-card">
+
+                <img src="images/Texas Cranberry Latte.png"
+                     alt="Texas Cranberry Latte"
+                     class="drink-image">
+
+                <h2>Texas Cranberry Latte</h2>
+
+                <p>
+                    A cranberry-inspired latte that captures
+                    the beauty of Texas skies as the sun goes down.
+                </p>
+
+                <label for="cranberryTemperature">
+                    Choose Hot or Iced:
+                </label>
+
+                <select class="form-select drink-temperature-select"
+                        id="cranberryTemperature">
+                    <option value="">Select temperature</option>
+                    <option value="Hot">Hot</option>
+                    <option value="Iced">Iced</option>
+                </select>
+
+                <label for="cranberrySize">Choose Your Size:</label>
+
+                <select class="form-select drink-size" id="cranberrySize">
+                    <option value="">Select a size</option>
+                    <option value="Small">Small - $2.99</option>
+                    <option value="Medium">Medium - $3.99</option>
+                    <option value="Large">Large - $4.99</option>
+                </select>
+
+                <button type="button"
+                        class="btn btn-sun add-cart"
+                        data-name="Texas Cranberry Latte"
+                        data-size-select="cranberrySize"
+                        data-temp-select="cranberryTemperature"
+                        data-price-by-size="true">
+                    Add to Cart
+                </button>
+
+            </article>
+
+            <!-- DRINK 4 -->
+            <article class="drink-card">
+
+                <img src="images/Sun Coffee Roast.png"
+                     alt="Sun Coffee Roast house blend"
+                     class="drink-image">
+
+                <h2>Sun Coffee Roast</h2>
+
+                <p>
+                    Our house blend meets a citrus dream,
+                    bringing a little sunshine to every cup.
+                </p>
+
+                <label for="sunCoffeeTemperature">
+                    Choose Hot or Iced:
+                </label>
+
+                <select class="form-select drink-temperature-select"
+                        id="sunCoffeeTemperature">
+                    <option value="">Select temperature</option>
+                    <option value="Hot">Hot</option>
+                    <option value="Iced">Iced</option>
+                </select>
+
+                <label for="sunCoffeeSize">Choose Your Size:</label>
+
+                <select class="form-select drink-size" id="sunCoffeeSize">
+                    <option value="">Select a size</option>
+                    <option value="Small">Small - $2.99</option>
+                    <option value="Medium">Medium - $3.99</option>
+                    <option value="Large">Large - $4.99</option>
+                </select>
+
+                <button type="button"
+                        class="btn btn-sun add-cart"
+                        data-name="Sun Coffee Roast"
+                        data-size-select="sunCoffeeSize"
+                        data-temp-select="sunCoffeeTemperature"
+                        data-price-by-size="true">
+                    Add to Cart
+                </button>
+
+            </article>
+
+        </div>
+
+        <!-- PRICE GUIDE -->
+        <section class="menu-price-guide">
+            <h2>A Size for Every Sip</h2>
+            <p>Small $2.99 &nbsp; | &nbsp; Medium $3.99 &nbsp; | &nbsp; Large $4.99</p>
+            <p class="homemade-message">
+                Made with love, served with sunshine!
+            </p>
+        </section>
+
+        <div class="menu-cart-link">
+            <a href="order.html" class="favorites-button">
+                View Your Shopping Cart
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Café del Sol | Casa de Café</p>
+    </footer>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
