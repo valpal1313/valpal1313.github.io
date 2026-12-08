@@ -1,0 +1,902 @@
+
+/* General Website Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 18px;
+    background-color: #f2e5cf;
+
+    /* Brown and cream vertical stripes */
+    background-image: repeating-linear-gradient(
+        90deg,
+        #f2e5cf 0px,
+        #f2e5cf 45px,
+        #80583f 45px,
+        #80583f 70px
+    );
+
+    color: #35251d;
+}
+
+/* Main White Container */
+
+.website-container {
+    width: 85%;
+    max-width: 1200px;
+    min-height: 480px;
+    margin: 25px auto;
+    padding: 25px 20px;
+
+    background-color: white;
+    border-radius: 18px;
+}
+
+/* Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: #35251d;
+    gap: 8px;
+}
+
+.logo:hover {
+    color: #35251d;
+}
+
+.logo-name {
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    display: block;
+}
+
+.logo small {
+    font-family: 'Amatic SC', cursive;
+    font-size: 14px;
+    font-weight: bold;
+    display: block;
+    text-align: center;
+}
+
+.sun-logo {
+    font-size: 75px;
+    color: #a58b45;
+    line-height: 1;
+}
+
+/* Navigation */
+
+.navbar {
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar-nav {
+    gap: 12px;
+}
+
+.nav-link {
+    font-family: 'Amatic SC', cursive;
+    font-size: 23px;
+    font-weight: bold;
+    color: #211a16;
+    white-space: nowrap;
+}
+
+.nav-link:hover {
+    color: #e76b1b;
+}
+
+/* Order Online Button */
+
+.order-button {
+    background-color: #ff7925;
+    border-radius: 10px;
+    padding: 5px 12px !important;
+    color: #211a16 !important;
+}
+
+.order-button:hover {
+    background-color: #e75e12;
+    color: white !important;
+}
+
+/* Tagline */
+
+.tagline {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.tagline h1 {
+    font-family: 'Caveat', cursive;
+    font-size: 32px;
+    color: #34251f;
+}
+
+/* Homepage Layout */
+
+.home-content {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    gap: 15px;
+
+    margin-top: 20px;
+    min-height: 170px;
+}
+
+/* Baristas */
+
+.barista-section img {
+    width: 100%;
+    max-width: 180px;
+    height: 245px;
+    object-fit: contain;
+}
+
+/* Hot Coffee */
+
+.featured-item img {
+    width: 100%;
+    max-width: 190px;
+    height: 150px;
+    object-fit: contain;
+}
+
+/* Favorites Button */
+
+.favorites-section {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.favorites-button {
+    display: inline-block;
+    padding: 6px 13px;
+
+    background-color: #ff7925;
+    border-radius: 10px;
+
+    color: #211a16;
+    text-decoration: none;
+
+    font-family: 'Amatic SC', cursive;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.favorites-button:hover {
+    background-color: #e75e12;
+    color: white;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 12px;
+    color: #79583f;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .website-container {
+        width: 96%;
+        margin: 10px auto;
+        padding: 15px;
+    }
+
+    .navbar-nav {
+        align-items: flex-start !important;
+    }
+
+    .home-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .barista-section img {
+        height: 190px;
+    }
+
+    .featured-item img {
+        height: 140px;
+    }
+
+    .tagline h1 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .home-content {
+        grid-template-columns: 1fr;
+    }
+
+    .barista-section img {
+        height: 210px;
+    }
+}
+
+/* Visit Us Page */
+.visit-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 450px;
+}
+
+.visit-information {
+    width: 100%;
+    padding: 35px 20px;
+}
+
+.visit-information h1 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 65px;
+    font-weight: bold;
+}
+
+.visit-information h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 35px;
+}
+
+.visit-details {
+    margin-top: 25px;
+}
+
+.visit-details h3 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.visit-details p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.visit-message {
+    font-family: 'Caveat', cursive;
+    font-size: 25px !important;
+}
+
+/* CAFÉ DEL SOL MERCH THEME */
+
+.merch-card {
+    background-color: #fffaf0;
+    border: 2px solid #d9b77c;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(89, 59, 42, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.merch-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 20px rgba(89, 59, 42, 0.2);
+}
+
+.merch-card .product-img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    background-color: #f5ead5;
+}
+
+.merch-title {
+    font-family: 'Amatic SC', cursive;
+    font-size: 34px;
+    font-weight: bold;
+    color: #70452d;
+}
+
+.merch-description {
+    font-family: 'Caveat', cursive;
+    font-size: 21px;
+    color: #76583f;
+}
+
+.merch-price {
+    font-size: 23px;
+    font-weight: bold;
+    color: #a96832;
+}
+
+.merch-size {
+    border: 1px solid #d9b77c;
+    background-color: #fffdf8;
+    color: #593b2a;
+    border-radius: 10px;
+}
+
+.merch-size:focus {
+    border-color: #b87932;
+    box-shadow: 0 0 0 0.2rem rgba(184, 121, 50, 0.2);
+}
+
+/* Golden café buttons */
+.btn-sun {
+    background-color: #d6a64f;
+    color: #593b2a;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    padding: 10px 20px;
+}
+
+.btn-sun:hover {
+    background-color: #bd8735;
+    color: white;
+}
+
+/* MERCH PAGE */
+
+.merch-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 35px;
+    width: 100%;
+    padding: 25px 20px 35px;
+}
+
+.merch-item {
+    flex: 1;
+    max-width: 390px;
+    text-align: center;
+    padding: 10px;
+}
+
+.merch-image {
+    width: 100%;
+    height: 290px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.merch-item h2 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 38px;
+    font-weight: bold;
+    color: #593b2a;
+}
+
+.merch-item p {
+    font-family: 'Caveat', cursive;
+    font-size: 21px;
+    color: #70452d;
+}
+
+.merch-price {
+    font-family: Arial, sans-serif !important;
+    font-size: 20px !important;
+    font-weight: bold;
+    color: #a96832 !important;
+}
+
+.merch-size {
+    max-width: 220px;
+    margin: 8px auto 15px;
+    border: 1px solid #d6a64f;
+}
+
+.merch-item .btn-sun {
+    display: block;
+    margin: 12px auto;
+    background-color: #ff7925;
+    color: #211a16;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Amatic SC', cursive;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 7px 22px;
+}
+
+.merch-item .btn-sun:hover {
+    background-color: #e75e12;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .merch-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .merch-item {
+        width: 100%;
+    }
+
+    .merch-image {
+        height: 250px;
+    }
+}
+
+/* ORDER ONLINE PAGE */
+
+.order-content {
+    max-width: 800px;
+    margin: 35px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.order-content h1 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 55px;
+    font-weight: bold;
+    color: #593b2a;
+}
+
+.order-subtitle {
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    color: #70452d;
+}
+
+.cart-items {
+    margin-top: 30px;
+}
+
+.cart-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #d9b77c;
+    color: #593b2a;
+    font-size: 17px;
+}
+
+.cart-total {
+    margin-top: 25px;
+    padding: 20px;
+    border-top: 2px solid #d9b77c;
+    color: #70452d;
+}
+
+.cart-total h3 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.cart-actions {
+    margin-top: 20px;
+}
+
+.empty-cart-message {
+    font-family: 'Caveat', cursive;
+    font-size: 22px;
+    color: #79583f;
+    margin-top: 20px;
+}
+/* OUR STORY PAGE */
+
+.story-content {
+    padding: 25px 35px 40px;
+    text-align: center;
+}
+
+.story-heading h1 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 70px;
+    font-weight: bold;
+    color: #593b2a;
+}
+
+.story-heading p {
+    font-family: 'Caveat', cursive;
+    font-size: 28px;
+    color: #a96832;
+}
+
+.story-section {
+    max-width: 800px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.story-section h2,
+.story-ending h2 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 43px;
+    font-weight: bold;
+    color: #70452d;
+    margin-bottom: 18px;
+}
+
+.story-section p,
+.story-ending p {
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    line-height: 1.7;
+    color: #594437;
+}
+
+.sunshine-story {
+    background-color: #fff8ec;
+    border-radius: 18px;
+    padding: 30px;
+}
+
+.story-ending {
+    max-width: 800px;
+    margin: 35px auto 10px;
+    padding: 20px;
+}
+
+.story-welcome {
+    font-size: 27px !important;
+    color: #a96832 !important;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .story-content {
+        padding: 15px;
+    }
+
+    .story-section {
+        padding: 15px;
+    }
+
+    .story-heading h1 {
+        font-size: 55px;
+    }
+}
+
+/* =================================
+   CAFE DEL SOL MENU PAGE
+================================= */
+
+.menu-content {
+    padding: 25px 25px 40px;
+    text-align: center;
+}
+
+.menu-heading h1 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 65px;
+    font-weight: bold;
+    color: #593b2a;
+}
+
+.menu-heading p {
+    font-family: 'Caveat', cursive;
+    font-size: 26px;
+    color: #70452d;
+}
+
+.menu-heading .homemade-message {
+    font-size: 23px;
+    color: #a96832;
+    font-weight: bold;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 950px;
+    margin: 30px auto;
+}
+
+.drink-card {
+    background-color: #fffaf2;
+    border: 1px solid #ead9c5;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(80, 50, 30, 0.08);
+}
+
+.drink-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 13px;
+    margin-bottom: 15px;
+    background-color: #f2e5cf;
+}
+
+.drink-card h2 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 39px;
+    font-weight: bold;
+    color: #593b2a;
+    margin-bottom: 10px;
+}
+
+.drink-card p {
+    font-family: 'Caveat', cursive;
+    font-size: 22px;
+    line-height: 1.4;
+    color: #70452d;
+    min-height: 62px;
+}
+
+.drink-card label {
+    display: block;
+    font-family: 'Caveat', cursive;
+    font-size: 20px;
+    color: #593b2a;
+    margin-top: 12px;
+}
+
+.drink-size,
+.drink-temperature-select {
+    max-width: 260px;
+    margin: 7px auto 12px;
+    border: 1px solid #d6a64f;
+    border-radius: 8px;
+}
+
+.drink-temperature {
+    display: inline-block;
+    font-family: 'Caveat', cursive;
+    font-size: 21px;
+    color: #a96832;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.drink-card .btn-sun {
+    display: block;
+    margin: 15px auto 5px;
+    background-color: #ff7925;
+    color: #211a16;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Amatic SC', cursive;
+    font-size: 23px;
+    font-weight: bold;
+    padding: 8px 28px;
+}
+
+.drink-card .btn-sun:hover {
+    background-color: #e75e12;
+    color: white;
+}
+
+.menu-price-guide {
+    max-width: 750px;
+    margin: 45px auto 25px;
+    padding: 25px 15px;
+    background-color: #fff8ec;
+    border-radius: 18px;
+}
+
+.menu-price-guide h2 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 40px;
+    font-weight: bold;
+    color: #593b2a;
+}
+
+.menu-price-guide p {
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    color: #70452d;
+}
+
+.menu-price-guide .homemade-message {
+    color: #a96832;
+    font-weight: bold;
+}
+
+.menu-cart-link {
+    margin: 25px auto;
+}
+
+@media (max-width: 768px) {
+
+    .menu-content {
+        padding: 15px 5px 30px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .drink-image {
+        height: 240px;
+    }
+
+    .menu-heading h1 {
+        font-size: 53px;
+    }
+}
+
+/* Homepage welcome section */
+
+.home-welcome {
+    text-align: center;
+    padding: 35px 15px 20px;
+}
+
+.home-welcome h1 {
+    color: #70472f;
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+.home-welcome p {
+    color: #8b705b;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Favorite items */
+
+.favorite-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 850px;
+    margin: 25px auto;
+}
+
+.favorite-card {
+    background: #fffaf2;
+    border: 1px solid #eee0ce;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.favorite-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(90,60,35,0.12);
+}
+
+.favorite-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.favorite-card h3 {
+    color: #795239;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.favorite-card p {
+    color: #8b705b;
+    font-size: 13px;
+}
+
+.favorite-button {
+    background: #f58232;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 13px 28px;
+    font-family: Georgia, serif;
+    transition: 0.3s;
+}
+
+.favorite-button:hover {
+    background: #a66c42;
+}
+
+@media(max-width:600px) {
+    .favorite-items {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .favorite-card img {
+        height: 115px;
+    }
+}
+
+/* Owners Featured Picture */
+
+.owners-section {
+    width: 85%;
+    max-width: 850px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.owners-section img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+.owners-caption {
+    margin-top: 20px;
+}
+
+.owners-caption h2 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 38px;
+    color: #a66b35;
+    font-weight: 700;
+}
+
+.owners-caption p {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: #76533c;
+}
+
+/* Centered Owners Picture */
+
+.home-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.owners-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.owners-section img {
+    display: block;
+    width: 75%;
+    max-width: 650px;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 auto;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+.owners-caption {
+    text-align: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.owners-caption h2 {
+    font-family: 'Amatic SC', cursive;
+    font-size: 38px;
+    color: #a66b35;
+}
+
+.owners-caption p {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: #76533c;
+}
+
+@media (max-width: 768px) {
+    .owners-section img {
+        width: 90%;
+        height: auto;
+    }
+}
